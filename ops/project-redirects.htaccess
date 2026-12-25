@@ -1,0 +1,11 @@
+# Merge into the domain-root .htaccess after RewriteEngine On.
+# 308 preserves request methods, deep links and query strings.
+RewriteRule ^(d3clock|swiss-commutes|uk-music-cities|classification-visualization|stylometric-analysis|leboncoin)/?$ /projects/$1/ [R=308,L]
+RewriteRule ^(d3clock|swiss-commutes|uk-music-cities|classification-visualization|stylometric-analysis|leboncoin)/(.+)$ /projects/$1/$2 [R=308,L]
+RewriteRule ^flipasio(?:/web)?/?$ /projects/flipasio/ [R=308,L]
+RewriteRule ^flipasio/(?:web/)?(.+)$ /projects/flipasio/$1 [R=308,L]
+RewriteRule ^european-monarchies-timeline(?:/www)?/?$ /projects/european-monarchies-timeline/ [R=308,L]
+RewriteRule ^european-monarchies-timeline/(?:www/)?(.+)$ /projects/european-monarchies-timeline/$1 [R=308,L]
+RewriteRule ^swiss-border-commutes/?$ /projects/swiss-commutes/ [R=308,L]
+RewriteRule ^swiss-border-commutes/(.+)$ /projects/swiss-commutes/$1 [R=308,L]
+RewriteRule ^geneva-commutes(?:/.*)?$ /projects/swiss-commutes/geneva/ [R=308,L]

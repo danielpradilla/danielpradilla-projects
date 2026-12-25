@@ -1,0 +1,3 @@
+Options -Indexes
+RedirectMatch 404 /projects/(?:.*/)?\.git(?:/|$)
+RedirectMatch 308 ^/projects/what-european-language-am-i-reading(/.*)?$ /projects/which-european-language-am-i-reading$1

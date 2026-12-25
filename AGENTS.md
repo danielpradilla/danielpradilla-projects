@@ -31,6 +31,9 @@ The current page includes deployed top-level projects that have a matching publi
 | Project | Deployed path | Repository |
 | --- | --- | --- |
 | Swiss Railway Clock in D3.js | `/d3clock/` | `danielpradilla/d3clock` |
+| Who Rules the Pumpkin World? | `/projects/halloween-who-rules-the-pumpkin-world/` | `danielpradilla/halloween-who-rules-the-pumpkin-world` |
+| The Giant Pumpkin Arms Race | `/projects/halloween-giant-pumpkins/` | `danielpradilla/halloween-giant-pumpkins` |
+| Which European language am I reading? | `/projects/which-european-language-am-i-reading/` | `danielpradilla/which-european-language-am-i-reading` |
 | UK Music Cities Explorer | `/uk-music-cities/` | `danielpradilla/uk-music-cities` |
 | The Braided Crowns of Europe | `/european-monarchies-timeline/www/` | `danielpradilla/european-monarchies-timeline` |
 | Classification Model Visualizer | `/classification-visualization/` | `danielpradilla/classification-visualization` |
